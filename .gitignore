@@ -1,0 +1,7 @@
+node_modules/
+backend/santezig.db*
+backend/__pycache__/
+backend/tests/__pycache__/
+*.pyc
+.DS_Store
+backend/voice_cache/

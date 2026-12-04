@@ -1,0 +1,16 @@
+{
+  "name": "santezig-platform",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SantéZig : pré-enregistrement, triage assisté et gestion des flux de santé (Ziguinchor)",
+  "scripts": {
+    "start": "python3 backend/app.py",
+    "serve": "python3 -m http.server 8080",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

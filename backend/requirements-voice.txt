@@ -1,0 +1,9 @@
+# Voix wolof (facultatif) : synthèse et reconnaissance de la parole.
+# Installer en plus de requirements.txt :  pip install -r backend/requirements-voice.txt
+# Pour un ordinateur sans carte graphique NVIDIA, la version CPU de PyTorch est plus légère :
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.24
+torch>=2.1
+transformers>=4.40,<5
+sentencepiece>=0.1.99
+datasets>=2.18,<4
